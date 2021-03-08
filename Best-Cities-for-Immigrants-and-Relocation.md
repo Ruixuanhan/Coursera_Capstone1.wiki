@@ -11,11 +11,11 @@ The main audience of this project should be the individuals planning to immigrat
 ## Data
 For this project the following data were used:
 
-* World Cities Database (Basic).  Data source: [World-Cities](https://simplemaps.com/data/world-cities)
-
+* World Cities Database (Basic update in 2020).  Data source: [World-Cities](https://simplemaps.com/data/world-cities)
+![](https://github.com/Ruixuanhan/Coursera_Capstone1/raw/main/World%20Cities%20Database%20(Basic).png)
   Description: The World Cities Database contains cities' population, latitude, and longitude 
 * 150 richest cities in the world by GDP in 2020. Data source: [150 Richest Cities](http://www.citymayors.com/statistics/richest-cities-2020.html)
- 
+ ![](https://github.com/Ruixuanhan/Coursera_Capstone1/raw/main/150%20richest%20cities.png)
   Description: The GDP top 50 city list with GDP was obtained from this source. The coordinator of each city was obtained from the world cities database which was used to explore the city. 
 * Data source : Fousquare API
 
