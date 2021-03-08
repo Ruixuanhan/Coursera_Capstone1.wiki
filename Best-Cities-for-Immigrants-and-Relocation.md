@@ -1,19 +1,18 @@
 # Best Cities for Immigrants and Relocation
 ## Introduction/Business Problem 
 
- With China's economic development, more and more people choose overseas investment and immigration.In recent years, due to the rapid increase in the number of Chinese immigration applicants, some popular countries have raised immigration thresholds and tightened immigration policies.As more and more countries launch projects to attract immigrants, the destinations of overseas Chinese immigrants will become more diversified, including some South American and African countries, which will gradually enter people's field of vision.The experience of living in many countries and cities is very scarce, and the cost is very high. Therefore, it is particularly important to obtain some suggestions based on data science. 
- 
-Cities with larger GDPs will generally have greater economic opportunities and higher standards of living, which is the first important factor for the immigration should be considered. In this project, the top 50 GDP cities in the world were chosen to compare and cluster.Through the collection the data in the entertainment, nature, sports, historical attractions, and culture, the world's most suitable cities for immigration are selected to provide references for those planning to emigrate. The result is also have reference significance for the international investment and the international travel planning.
+ With China's economic development, more and more people choose overseas investment and immigration. In recent years, due to the rapid increase in the number of Chinese immigration applicants, some popular countries have raised immigration thresholds and tightened immigration policies. As more and more countries launch projects to attract immigrants, the destinations of overseas Chinese immigrants will become more diversified, including some South American and African countries, which will gradually enter people's field of vision. The experience of living in many countries and cities is very scarce, and the cost is very high. Therefore, it is particularly important to obtain some suggestions based on data science.
+Cities with larger GDPs will generally have greater economic opportunities and higher standards of living, which is the first important factor for immigration that should be considered. In this project, the top 50 GDP cities in the world were chosen to compare and cluster. Through the collection, the data in the entertainment, nature, sports, historical attractions, and culture, the world's most suitable cities for immigration are selected to provide references for those planning to emigrate. The result also has reference significance for international investment and international travel planning.
  
 ## Data
 For this project the following data were used:
 
 * World Cities Database (Basic).  Data source: [World-Cities](https://simplemaps.com/data/world-cities)
 
-  Description:The World Cities Database contains cities's population, latitude and longitude 
+  Description: The World Cities Database contains cities' population, latitude, and longitude 
 * 150 richest cities in the world by GDP in 2020. Data source: [150 Richest Cities](http://www.citymayors.com/statistics/richest-cities-2020.html)
  
-  Description:The GDP top 50 city list with GDP was obtained from this source. The coordinator of each city was obtained from the world cities database which were used for explore the city. 
+  Description: The GDP top 50 city list with GDP was obtained from this source. The coordinator of each city was obtained from the world cities database which was used to explore the city. 
 * Data source : Fousquare API
 
-  Description : By using this API we will get 100 venues in each city.
+  Description: By using this API we will get 100 venues in each city.
