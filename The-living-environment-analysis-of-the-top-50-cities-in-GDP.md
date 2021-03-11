@@ -9,7 +9,8 @@ Cities with larger GDPs will generally have greater economic opportunities and h
 ## 1.3 Interest
 The main audience of this project should be the individuals planning to immigrate or relocate abroad and immigration agencies. The results may also interest the individuals and companies planning to invest, cooperate or travel internationally.  
  
-## 1.2 Data Description
+# 2. Data acquisition and cleaning
+## 2.1 Data sources
 For this project the following data were used:
 
 * World Cities Database (Basic update in 2020).  Data source: [World-Cities](https://simplemaps.com/data/world-cities)
@@ -21,5 +22,14 @@ For this project the following data were used:
 * Data source : Fousquare API
 
   Description: By using this API we will get 100 venues in each city.
+## 2.2 Data cleaning
+The data of the World Cities Database was downloaded from the website and then upload to the GitHub repository. The data of the 150 richest cities in the world by GDP in 2020 was scraped from the website. I decided to only use the data of the top 50 cities in GDP, which have more attraction for the main audience.
+
+The latitude and longitude of those 50 cities were obtained by combining the data with the World Cities Database. There are several problems with the dataset.
+
+First, some city names in the data of the richest 50 cities do not match with those in the World Cities Database. Modified the city name in the richest city dataframe to match. Second, the cities were identified by their names. However, there were different cities with the same names, which cause get several different coordinators for one city. Since the World cities database was sorted by the
+
+population, and top GDP always come from the big cities. The first coordinator of the city was considered as the correct one. Therefore, cities with duplicate names just keep the first data and remove the rest duplicated.clean
+
 # 2.Methodology
 As a database, I used the GitHub repository in my study. My master data has the main components city, country, latitude, and longitude, population, GDP, Latitude, and Longitude information of the city.
