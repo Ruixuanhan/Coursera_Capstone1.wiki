@@ -1,11 +1,12 @@
 # 1. Introduction
-## 1.1 Description & Disscusion of the Background 
+## 1.1 Background 
 
 With China's economic development, more and more people choose overseas investment and immigration. In recent years, due to the rapid increase in the number of Chinese immigration applicants, some popular countries have raised immigration thresholds and tightened immigration policies. As more and more countries launch projects to attract immigrants, the destinations of overseas Chinese immigrants will become more diversified, including some South American and African countries, which will gradually enter people's field of vision. The experience of living in many new countries and cities is very scarce, and the cost may also very high. Therefore, it is particularly important to obtain some suggestions based on data science.
 
-
+## 1.2 Problem 
 Cities with larger GDPs will generally have greater economic opportunities and higher standards of living, which is the first important factor for immigration that should be considered. In this project, the living environment analysis of the top 50 cities in GDP was chosen to compare and cluster. Through the collection of living environment data in the entertainment, nature, sports, historical attractions, and culture, the world's most suitable cities for a living are selected to provide references for those planning to emigrate. 
 
+## 1.3 Interest
 The main audience of this project should be the individuals planning to immigrate or relocate abroad and immigration agencies. The results may also interest the individuals and companies planning to invest, cooperate or travel internationally.  
  
 ## 1.2 Data Description
