@@ -26,10 +26,10 @@ For this project the following data were used:
 The data of the World Cities Database was downloaded from the website and then upload to the GitHub repository. The data of the 150 richest cities in the world by GDP in 2020 was scraped from the website. I decided to only use the data of the top 50 cities in GDP, which have more attraction for the main audience.
 
 The latitude and longitude of those 50 cities were obtained by combining the data with the World Cities Database. There are several problems with the dataset.
+First, some city names in the data of the richest 50 cities do not match with those in the World Cities Database.  The city names in the richest city dataframe were modified manually to match.
+ Second, the cities were identified by their names. However, there were different cities with the same names, which cause get several different coordinators for one city. Since the World cities database was sorted by the population, and top GDP always comes from the big cities. The first coordinator of the city was considered the correct one. Therefore, cities with duplicate names just keep the first data and remove the rest duplicated.
+After cleaning, my master data which has the main components City, Country, Latitude, Longitude, GDP, Population and the Est annual growth rate 2005-2020 of the top 50 cities.
 
-First, some city names in the data of the richest 50 cities do not match with those in the World Cities Database. Modified the city name in the richest city dataframe to match. Second, the cities were identified by their names. However, there were different cities with the same names, which cause get several different coordinators for one city. Since the World cities database was sorted by the
-
-population, and top GDP always come from the big cities. The first coordinator of the city was considered as the correct one. Therefore, cities with duplicate names just keep the first data and remove the rest duplicated.clean
 
 # 2.Methodology
 As a database, I used the GitHub repository in my study. My master data has the main components city, country, latitude, and longitude, population, GDP, Latitude, and Longitude information of the city.
